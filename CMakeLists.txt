@@ -240,6 +240,7 @@ add_library(OurCoreLib OBJECT
         src/player-skills.c
         src/player-timed.c
         src/player-util.c
+        src/player-vocation.c
         src/project.c
         src/project-feat.c
         src/project-mon.c
@@ -823,6 +824,7 @@ set(ANGBAND_TEST_CASE_SOURCES
     player/pathfind.c
     player/playerstat.c
     player/timed.c
+    player/vocation.c
     trivial/trivial.c
     z-bitflag/bitflag.c
     z-dice/dice.c

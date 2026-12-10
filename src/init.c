@@ -58,6 +58,7 @@
 #include "player-abilities.h"
 #include "player-history.h"
 #include "player-timed.h"
+#include "player-vocation.h"
 #include "project.h"
 #include "randname.h"
 #include "songs.h"
@@ -1945,6 +1946,7 @@ static struct {
 	{ "summons", &summon_parser },
 	{ "objects", &object_parser },
 	{ "abilities", &ability_parser },
+	{ "vocations", &vocation_parser },
 	{ "ego-items", &ego_parser },
 	{ "history charts", &history_parser },
 	{ "bodies", &body_parser },

@@ -173,6 +173,7 @@ ANGFILES0 = \
 	player-skills.o \
 	player-timed.o \
 	player-util.o \
+	player-vocation.o \
 	player.o \
 	project.o \
 	project-feat.o \

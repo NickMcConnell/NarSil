@@ -64,6 +64,7 @@ NarSil is a very complex game, and it may be difficult to grasp everything at fi
    hacking/debug
    hacking/how-it-works
    hacking/metadoc
+   vocations
 
 
 Indices and tables
